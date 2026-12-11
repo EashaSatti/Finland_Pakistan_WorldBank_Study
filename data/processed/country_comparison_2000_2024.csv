@@ -1,0 +1,19 @@
+country,indicator,value_2000,value_2024,change,change_type
+Finland,gdp_per_capita,24335.92,53155.55,118.42,Percentage Change
+Finland,gdp_growth,5.75,0.37,-5.38,Percentage Point Change
+Finland,inflation,3.04,1.58,-1.47,Percentage Point Change
+Finland,life_expectancy,77.47,82.34,4.87,Absolute Change
+Finland,population,5176209.0,5619911.0,8.57,Percentage Change
+Finland,urban_population,67.12,74.26,7.14,Percentage Point Change
+Finland,internet_users,37.25,93.72,56.48,Percentage Point Change
+Finland,electricity_access,100.0,100.0,0.0,Percentage Point Change
+Finland,unemployment,11.13,8.4,-2.73,Percentage Point Change
+Pakistan,gdp_per_capita,642.34,1479.48,130.33,Percentage Change
+Pakistan,gdp_growth,4.26,3.08,-1.18,Percentage Point Change
+Pakistan,inflation,4.37,12.63,8.27,Percentage Point Change
+Pakistan,life_expectancy,61.9,67.8,5.9,Absolute Change
+Pakistan,population,154879127.0,251269164.0,62.24,Percentage Change
+Pakistan,urban_population,33.0,39.17,6.17,Percentage Point Change
+Pakistan,internet_users,,57.25,,Percentage Point Change
+Pakistan,electricity_access,72.8,95.7,22.9,Percentage Point Change
+Pakistan,unemployment,0.61,5.49,4.88,Percentage Point Change
